@@ -1,49 +1,29 @@
-import Image from "next/image";
-import Stripes from "@/public/images/stripes-dark.svg";
-
 export default function Cta() {
   return (
     <section>
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div
-          className="relative overflow-hidden rounded-2xl text-center shadow-xl before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:rounded-2xl before:bg-gray-900"
-          data-aos="zoom-y-out"
-        >
-          {/* Glow */}
-          <div
-            className="absolute bottom-0 left-1/2 -z-10 -translate-x-1/2 translate-y-1/2"
-            aria-hidden="true"
-          >
-            <div className="h-56 w-[480px] rounded-full border-[20px] border-blue-500 blur-3xl" />
-          </div>
-          {/* Stripes illustration */}
-          <div
-            className="pointer-events-none absolute left-1/2 top-0 -z-10 -translate-x-1/2 transform"
-            aria-hidden="true"
-          >
-            <Image
-              className="max-w-none"
-              src={Stripes}
-              width={768}
-              height={432}
-              alt="Stripes"
-            />
-          </div>
-          <div className="px-4 py-12 md:px-12 md:py-20">
-            <h2 className="mb-6 border-y text-3xl font-bold text-gray-200 [border-image:linear-gradient(to_right,transparent,--theme(--color-slate-700/.7),transparent)1] md:mb-12 md:text-4xl">
-              Create your next project with Simple
-            </h2>
-            <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center">
+      <div className="mx-auto max-w-6xl px-4 pb-10 sm:px-6">
+        <div className="overflow-hidden rounded-[2rem] bg-gray-950 shadow-xl">
+          <div className="grid gap-8 px-6 py-10 md:grid-cols-[1fr_0.8fr] md:items-center md:px-12 md:py-14">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-wider text-gray-400">
+                Limited launch offer
+              </p>
+              <h2 className="mt-3 text-3xl font-bold text-white md:text-4xl">
+                Step into the season with 15% off your first pair.
+              </h2>
+            </div>
+            <div className="flex flex-col gap-3 sm:flex-row md:justify-end">
               <a
-                className="btn group mb-4 w-full bg-linear-to-t from-blue-600 to-blue-500 bg-[length:100%_100%] bg-[bottom] text-white shadow-sm hover:bg-[length:100%_150%] sm:mb-0 sm:w-auto"
+                className="btn bg-white text-gray-950 shadow-sm hover:bg-gray-100"
+                href="#collection"
+              >
+                Shop now
+              </a>
+              <a
+                className="btn border border-white/20 bg-white/5 text-white hover:bg-white/10"
                 href="#0"
               >
-                <span className="relative inline-flex items-center">
-                  Start Free Trial{" "}
-                  <span className="ml-1 tracking-normal text-blue-300 transition-transform group-hover:translate-x-0.5">
-                    -&gt;
-                  </span>
-                </span>
+                Size guide
               </a>
             </div>
           </div>
